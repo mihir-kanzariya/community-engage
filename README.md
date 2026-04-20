@@ -2,6 +2,22 @@
 
 AI-powered community engagement template for Claude Code. Helps founders and makers engage authentically across Reddit, Twitter/X, Product Hunt, Hacker News, IndieHackers, LinkedIn, and Discord.
 
+## Requirements
+
+- **[OpenOwl](https://openowl.dev)** - AI desktop automation MCP server. Gives your AI assistant the ability to see your screen, click, type, and interact with any app or browser. Required for automated engagement actions (opening tabs, navigating platforms, posting replies).
+- **[Claude Code](https://claude.ai/claude-code)** or **[Codex CLI](https://github.com/openai/codex)** - AI coding assistant that runs the engagement skills. You need at least one installed.
+
+```bash
+# Install OpenOwl
+npm install -g openowl
+
+# Install Claude Code (recommended)
+npm install -g @anthropic-ai/claude-code
+
+# Or install Codex CLI
+npm install -g @openai/codex
+```
+
 ## Quick Start
 
 ```bash
